@@ -1,11 +1,11 @@
 ## https://github.com/scillidan/scripts
 
 e: bash explorer-cd.sh
-td: cd "$USERHOME/Share" && tere.bat
 ef: bash es-files.sh
+clrp: Clear-PowerShellHistory.cmd
 
 ## scoop
-ffscoop: fzf-scoop-buckets.cmd
+fscoop: fzf-scoop-buckets.cmd
 schk: scoop-formatjson-checkver.cmd "$*"
 sdep: scoop-check-depends.cmd "$*"
 sldd: scoop-ldd.cmd $1
