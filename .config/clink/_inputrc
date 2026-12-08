@@ -18,8 +18,6 @@ set keymap emacs
 "\t": clink-select-complete
 ## Shift-Tab
 "\e[Z": old-menu-complete-backward
-## Ctrl-Space
-"\e[27;5;32~": clink-select-complete
 
 "\C-x\C-f": dump-functions
 "\C-x\C-m": dump-macros

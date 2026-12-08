@@ -1,6 +1,8 @@
-autosuggest.strategy = history completion
 # autosuggest.enable = false
+autosuggest.strategy = history completion
+clink.autostart = call %USERHOME%\Share\dotfiles.win\.config\clink\init.cmd
 clink.autoupdate = off
+clink.logo = none
 direnv.enable = true
 fzf.default_bindings = true
 fzf.height = 99%
