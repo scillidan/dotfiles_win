@@ -1,6 +1,6 @@
 # autosuggest.enable = false
 autosuggest.strategy = history completion
-clink.autostart = call %USERHOME%\Share\dotfiles.win\.config\clink\init.cmd
+clink.autostart = call %USERHOME%\Share\dotfiles_win\.config\clink\init.cmd
 clink.autoupdate = off
 clink.logo = none
 direnv.enable = true
