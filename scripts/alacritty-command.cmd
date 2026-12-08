@@ -1,5 +1,2 @@
-@echo off
-setlocal
-set "ALC_CMD=%~1"
+set "ALC_CMD=%*"
 call "%~dp0alacritty.cmd"
-endlocal
