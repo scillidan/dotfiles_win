@@ -10,7 +10,7 @@ if not exist "%CONFIG%" (
     exit /b 1
 )
 REM Theme switching lives in Share/dotfiles/scripts/lib/themes.py.
-for /f "usebackq delims=" %%t in (`python "%USERHOME%\Share\dotfiles\scripts\lib\themes.py" alacritty 2^>nul`) do set "THEME=%%t"
+for /f "usebackq delims=" %%t in (`python "%USERHOME%\Share\dotfiles\scripts\themes\theme.py" alacritty 2^>nul`) do set "THEME=%%t"
 if not defined THEME (
     echo boot: no theme from scripts/lib/themes.py >&2
     exit /b 1
