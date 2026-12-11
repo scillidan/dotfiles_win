@@ -1,3 +1,5 @@
+rb: explorer.exe shell:RecycleBinFolder
+
 ## scoop
 ss: scoop search
 si: scoop install
