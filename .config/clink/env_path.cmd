@@ -1,5 +1,7 @@
 REM https://stackoverflow.com/questions/40909459/set-path-with-multiple-lines
 set PATH=^
+%    =%%USERHOME%\Share\projs\terminal-theme-switch\bin;^
+%    =%%USERHOME%\Share\projs\terminal-theme-switch\legacy\alacritty\bin;^
 %    =%%USERHOME%\Share\dotfiles\scripts;^
 %    =%%USERHOME%\Share\dotfiles_win\scripts;^
 %    =%%USERHOME%\Share\scripts;^
