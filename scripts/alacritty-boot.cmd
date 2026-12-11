@@ -3,19 +3,17 @@ if not defined USERHOME (
     echo boot: USERHOME missing >&2
     exit /b 1
 )
-REM CONFIG is inherited from alacritty.cmd; default it so boot works on its own.
-if not defined CONFIG set "CONFIG=%USERHOME%\Share\dotfiles\.config\alacritty\alacritty.toml"
-if not exist "%CONFIG%" (
-    echo boot: missing %CONFIG% >&2
+REM Theme switching lives in Share/dotfiles/scripts/themes/theme.py; it writes a
+REM launch config that imports the user config plus the chosen theme.
+for /f "usebackq delims=" %%t in (`python "%USERHOME%\Share\dotfiles\scripts\themes\theme.py" alacritty 2^>nul`) do set "WRAPPER=%%t"
+if not defined WRAPPER (
+    echo boot: theme.py alacritty failed >&2
     exit /b 1
 )
-REM Theme switching lives in Share/dotfiles/scripts/lib/themes.py.
-for /f "usebackq delims=" %%t in (`python "%USERHOME%\Share\dotfiles\scripts\themes\theme.py" alacritty 2^>nul`) do set "THEME=%%t"
-if not defined THEME (
-    echo boot: no theme from scripts/lib/themes.py >&2
+if not exist "%WRAPPER%" (
+    echo boot: missing %WRAPPER% >&2
     exit /b 1
 )
-set "THEME=%THEME:\=/%"
 
-alacritty.exe --config-file "%CONFIG%" --option=general.import=['%THEME%'] --working-directory "%USERHOME%\Downloads" %ALC_ARGS% --command cmd.exe /K "%~dp0alacritty-shell.cmd"
+alacritty.exe --config-file "%WRAPPER%" --working-directory "%USERHOME%\Downloads" %ALC_ARGS% --command cmd.exe /K "%~dp0alacritty-shell.cmd"
 exit /b %ERRORLEVEL%
