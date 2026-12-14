@@ -2,7 +2,7 @@
 
 e: bash explorer-cd.sh
 ef: bash es-files.sh
-clrp: Clear-PowerShellHistory.cmd
+pwshc: Clear-PowerShellHistory.cmd
 
 ## scoop
 fscoop: fzf-scoop-buckets.cmd
@@ -10,4 +10,4 @@ schk: scoop-formatjson-checkver.cmd "$*"
 sdep: scoop-check-depends.cmd "$*"
 sldd: scoop-ldd.cmd $1
 sh2: scoop-home.cmd
-saud: bash scoop-audit.sh
+saud: scoop-audit.cmd
