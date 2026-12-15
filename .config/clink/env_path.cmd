@@ -4,6 +4,7 @@ set PATH=^
 %    =%%USERHOME%\Share\dotfiles\scripts\themes;^
 %    =%%USERHOME%\Share\dotfiles_win\scripts;^
 %    =%%USERHOME%\Share\projs\fzf-scripts;^
+%    =%%USERHOME%\Share\projs\fzf-scripts\win;^
 %    =%%USERHOME%\Share\projs\llm-scripts;^
 %    =%%USERHOME%\Share\scripts;^
 %    =%%USERHOME%\Share\scripts\win;^
