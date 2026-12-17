@@ -1,3 +1,5 @@
+set "MAN_DB_DOCS_DIR=%USERHOME%/.local/share/man-db"
+
 REM bat
 set "BAT_STYLE=numbers,changes"
 
