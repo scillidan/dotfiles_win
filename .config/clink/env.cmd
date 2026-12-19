@@ -19,6 +19,7 @@ rem GOPATH=%USERHOME%/.local/go
 rem PIPX_HOME=%USERHOME%/.pipx
 rem PIPX_BIN_DIR=%USERHOME%/.local/bin/pipx
 rem CARGO_TARGET_DIR=%USERHOME%/.cache/cargo
+rem QUTE_DOWNLOAD_DIR=%USERHOME%/Downloads
 
 REM Add the following into User's PATH
 rem %USERHOME%/.local/bin
