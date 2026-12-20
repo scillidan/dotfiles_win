@@ -28,10 +28,10 @@ rem %GOPATH%/bin
 rem %PIPX_BIN_DIR%
 
 REM Personal User's PATH
-rem %USERHOME%/Share/scripts/context
+rem %USERHOME%/Share/scripts/scriptscontext
 
 REM Finally, reset/reinstall pkgs
-REM bash %USERHOME%/Share/scripts/win/scoop-audit.sh
+REM bash %USERHOME%/Share/scripts/scripts/win/scoop-audit.sh
 
 set "EDITOR=nvim"
 set "VISUAL=nvim"
