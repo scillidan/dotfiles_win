@@ -7,19 +7,20 @@ REM This is my notes; however, do not use variables in the values, but rather us
 
 REM Add the following into System's PATH and ensure them on the top.
 REM Visual Studio, MSBuild, tar, find, sort ... possibly to be affected.
-rem %SCOOP%\apps\git\current\bin
 rem %SCOOP%\apps\git\current\usr\bin
-rem %SCOOP%\apps\git\current\cmd
 rem %SCOOP%\shims
 
 REM Add the following into User variables
 rem SCOOP=%USERHOME%/Scoop
 rem SCOOP_GLOBAL=%USERHOME%/Scoop-Global
+rem CARGO_TARGET_DIR=%USERHOME%/.cache/cargo
 rem GOPATH=%USERHOME%/.local/go
 rem PIPX_HOME=%USERHOME%/.pipx
 rem PIPX_BIN_DIR=%USERHOME%/.local/bin/pipx
-rem CARGO_TARGET_DIR=%USERHOME%/.cache/cargo
 rem QUTE_DOWNLOAD_DIR=%USERHOME%/Downloads
+REM For personal use
+rem "DEVDOCS_DOCS_DIR=%USERHOME%/.local/share/devdocs"
+rem "STARDICT_DATA_DIR=%USERHOME%/.local/share/stardict"
 
 REM Add the following into User's PATH
 rem %USERHOME%/.local/bin
