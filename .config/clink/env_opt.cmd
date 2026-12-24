@@ -25,3 +25,6 @@ set "FZF_RG_RG_OPTIONS=--hidden --follow"
 
 REM clink-wd
 set "CLINK_WD_DATA=%USERHOME%/.local/share/clink-wd/points"
+
+REM clink-yaml-alias
+set "CLINK_YAML_ALIAS_DIR=%USERHOME%/Share/dotfiles/aliases"
