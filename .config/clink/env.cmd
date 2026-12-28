@@ -20,6 +20,7 @@ rem PIPX_BIN_DIR=%USERHOME%/.local/bin/pipx
 rem QUTE_DOWNLOAD_DIR=%USERHOME%/Downloads
 REM For personal use
 rem "DEVDOCS_DOCS_DIR=%USERHOME%/.local/share/devdocs"
+rem "DOCSET_DIR=%USERHOME%/.local/share/docset"
 rem "STARDICT_DATA_DIR=%USERHOME%/.local/share/stardict"
 
 REM Add the following into User's PATH
